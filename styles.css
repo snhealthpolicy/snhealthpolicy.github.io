@@ -13,16 +13,13 @@
 
 .header .site-logo {
   display: block;
-  width: auto;
-  height: 75px;
-  max-width: 403px;
-  object-fit: contain;
+  width: 240px;
+  height: auto;
 }
 
 /* Mobile logo sizing */
-@media (max-width: 768px) {
+@media (max-width: 850px) {
   .header .site-logo {
-    height: 50px;
-    max-width: 250px;
+    width: 160px;
   }
 }
