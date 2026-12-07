@@ -1,1 +1,32 @@
-const menu=document.querySelector('.menu');const nav=document.querySelector('#links');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));const search=document.querySelector('#billSearch');const filter=document.querySelector('#billFilter');const bills=[...document.querySelectorAll('.bill')];function updateBills(){let count=0;for(const bill of bills){const show=(filter.value==='all'||bill.dataset.topic===filter.value)&&bill.dataset.search.includes(search.value.trim().toLowerCase());bill.hidden=!show;if(show)count++;}document.querySelector('#empty').hidden=count!==0;}search.addEventListener('input',updateBills);filter.addEventListener('change',updateBills);document.querySelector('#year').textContent=new Date().getFullYear();
+const header = document.querySelector(".header");
+const menu = header.querySelector(".menu");
+const navigation = header.querySelector("nav");
+
+function closeMenu() {
+  menu.setAttribute("aria-expanded", "false");
+}
+
+menu.hidden = false;
+header.classList.add("enhanced");
+
+menu.addEventListener("click", () => {
+  menu.setAttribute("aria-expanded", String(menu.getAttribute("aria-expanded") !== "true"));
+});
+
+navigation.addEventListener("click", (event) => {
+  if (event.target.closest("a")) closeMenu();
+});
+
+header.addEventListener("focusout", (event) => {
+  if (!header.contains(event.relatedTarget)) closeMenu();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+    closeMenu();
+    menu.focus();
+  }
+});
+
+window.matchMedia("(max-width: 850px)").addEventListener("change", closeMenu);
+document.querySelector("#year").textContent = new Date().getFullYear();

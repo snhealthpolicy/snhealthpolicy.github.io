@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102f45">
+  <meta name="description" content="SNHP examines legislation and policy proposals that affect healthcare access and the health of communities. We follow legislative developments and explain what proposed changes could mean for students, patients, and families.">
+  <title>Policy &amp; Legislation | Student Network for Health Policy</title>
+  <link rel="canonical" href="https://snhealthpolicy.org/policy/">
+  <link rel="icon" type="image/png" href="../assets/snhp-icon.png" sizes="192x64">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+  <script src="../tracker.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../" aria-label="SNHP home">
+        <img class="site-logo" src="../assets/snhp-logo.png" width="720" height="225" alt="Student Network for Health Policy">
+      </a>
+      <button class="menu" hidden type="button" aria-controls="links" aria-expanded="false">Menu</button>
+      <nav id="links" aria-label="Primary navigation">
+        <a href="../about/">About</a>
+        <a href="../policy/" aria-current="page">Policy &amp; Legislation</a>
+        <a href="../education/">Education</a>
+        <a class="button primary" href="../get-involved/">Get Involved</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="hero"><div class="wrap hero-layout">
+      <div><p class="eyebrow">Policy &amp; Legislation</p><h1>Understanding the policies that shape healthcare.</h1></div>
+      <div class="hero-intro">
+        <p>SNHP examines legislation and policy proposals that affect healthcare access and the health of communities. We follow legislative developments and explain what proposed changes could mean for students, patients, and families.</p>
+        <div class="actions"><a class="button primary" href="#tracker">Explore the tracker <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </div></header>
+    <section id="tracker" class="section wrap tracker" aria-labelledby="tracker-title">
+      <p class="eyebrow">90th Texas Legislature · Regular session</p>
+      <h2 id="tracker-title">Texas Legislative Tracker</h2>
+      <p>Explore selected proposals affecting healthcare access. Inclusion in the tracker does not indicate an SNHP position. Follow the official record for the latest action on each bill.</p>
+      <form id="tracker-filters" class="tracker-filters" role="search" aria-label="Search and filter bills" hidden>
+        <label for="bill-search">Search bills
+          <input id="bill-search" type="search" placeholder="Bill number, keyword, or author">
+        </label>
+        <label for="bill-topic">Topic
+          <select id="bill-topic"><option value="">All topics</option></select>
+        </label>
+        <label for="bill-status">Status
+          <select id="bill-status"><option value="">All statuses</option></select>
+        </label>
+        <button type="reset" class="button tracker-reset">Reset filters</button>
+      </form>
+      <p id="tracker-message" class="tracker-message" role="status"></p>
+      <noscript><p>Visit <a href="https://capitol.texas.gov/">Texas Legislature Online</a> to look up bill numbers, texts, and official actions.</p></noscript>
+      <table id="tracker-results" class="tracker-table" role="table" aria-label="Selected Texas bills" hidden>
+        <thead role="rowgroup"><tr role="row">
+          <th scope="col" role="columnheader">Bill &amp; topic</th>
+          <th scope="col" role="columnheader">Proposal</th>
+          <th scope="col" role="columnheader">Legislative status</th>
+        </tr></thead>
+        <tbody role="rowgroup" id="tracker-rows"></tbody>
+      </table>
+      <details class="tracker-method">
+        <summary>How we select and verify bills</summary>
+        <p>SNHP selects bills related to healthcare access and checks the filed text and legislative history on Texas Legislature Online. Each entry lists the date it was checked. To flag a correction, <a href="../get-involved/">contact SNHP</a> with the bill number and official source.</p>
+      </details>
+    </section>
+    <section class="section wrap editorial-layout">
+      <div><p class="eyebrow">Policy analysis</p><h2>Issues in healthcare access</h2><p>These topics offer a starting point for reading health legislation and asking how a proposal could affect daily life.</p></div>
+      <div class="editorial-list">
+        <article><h3>Children’s health coverage</h3><p>How do families apply for and keep coverage through Medicaid or the Children’s Health Insurance Program (CHIP)? Enrollment and renewal rules are central questions when reading proposals about children’s insurance.</p></article>
+        <article><h3>Maternal health</h3><p>What care can people obtain during pregnancy and after childbirth? Look for provisions about postpartum coverage and access to maternal health services.</p></article>
+        <article><h3>Food security</h3><p>Who can get nutrition assistance, and what steps must they take to receive it? These questions connect public benefits with a household’s ability to obtain nutritious food.</p></article>
+        <article><h3>Healthcare access and quality</h3><p>Coverage, affordability, and the availability of services all shape whether people can get care. Research and quality improvement help us ask how well that care meets patients’ needs.</p></article>
+      </div>
+    </section>
+    <section class="section policy"><div class="wrap split">
+      <div><p class="eyebrow">Texas legislation</p><h2>Read a proposal in its own words.</h2></div>
+      <div class="policy-copy"><p>Start with the bill number and legislative session. Compare the version under discussion with its history to see what has changed and which actions have been recorded.</p><a class="text-link" href="https://capitol.texas.gov/Resources/FollowABill.aspx">Learn how to follow a Texas bill <span aria-hidden="true">↗</span></a></div>
+    </div></section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div><strong>Student Network for Health Policy</strong><p>Student-led policy analysis, legislative advocacy, and community education in Dallas, Texas.</p></div>
+        <nav aria-label="Footer navigation"><a href="../about/">About</a><a href="../policy/" aria-current="page">Policy &amp; Legislation</a><a href="../education/">Education</a><a href="../get-involved/">Get Involved</a></nav>
+      </div>
+      <div class="footer-note"><span>© <span id="year">2026</span> SNHP</span><span>This website is an independent student-organization publication and is not an official UT Southwestern publication.</span></div>
+    </div>
+  </footer>
+</body>
+</html>
